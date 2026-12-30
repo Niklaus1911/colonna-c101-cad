@@ -1,0 +1,10 @@
+# ambiente Python
+.venv/
+__pycache__/
+*.pyc
+
+# file temporanei della generazione
+.cache/
+
+# gli STEP superano il limite di GitHub: nella repo ci sono gli ZIP
+modello-3d/*.step

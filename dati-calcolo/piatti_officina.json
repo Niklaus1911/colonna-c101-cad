@@ -1,0 +1,44 @@
+[
+ {
+  "tipo": "S1",
+  "pannelli": 81,
+  "fori": 2514,
+  "richiesti": 2514,
+  "passo": 75
+ },
+ {
+  "tipo": "C1",
+  "pannelli": 86,
+  "fori": 2514,
+  "richiesti": 2514,
+  "passo": 75
+ },
+ {
+  "tipo": "S2",
+  "pannelli": 81,
+  "fori": 3028,
+  "richiesti": 3028,
+  "passo": 75
+ },
+ {
+  "tipo": "C2",
+  "pannelli": 86,
+  "fori": 3028,
+  "richiesti": 3028,
+  "passo": 75
+ },
+ {
+  "tipo": "S3",
+  "pannelli": 45,
+  "fori": 412,
+  "richiesti": 412,
+  "passo": 75
+ },
+ {
+  "tipo": "C3",
+  "pannelli": 50,
+  "fori": 412,
+  "richiesti": 412,
+  "passo": 75
+ }
+]
